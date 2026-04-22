@@ -1,0 +1,313 @@
+2026-03-26 19:16:41,115 [INFO] ======================================================================
+2026-03-26 19:16:41,116 [INFO] FreSS-Net  —  3-Phase Grid Search v4  [极速防OOM增强版]
+2026-03-26 19:16:41,117 [INFO] DATA_DIR = ./data  |  DEVICE = cuda  |  SEED = 77
+2026-03-26 19:16:41,117 [INFO] FAST: epochs=15, T0=5, early_stop=6
+2026-03-26 19:16:41,118 [INFO] FINAL: epochs=100, T0=15, early_stop=18
+2026-03-26 19:16:41,119 [INFO] Trials: P1=40, P2=30, P3=27
+2026-03-26 19:16:41,119 [INFO] OOM Protection: Checkpointing + Detach Consistency + Grad Accumulation
+2026-03-26 19:16:41,120 [INFO] ======================================================================
+2026-03-26 19:16:41,120 [INFO]   [GPU startup] alloc=0.00GB  reserved=0.00GB
+2026-03-26 19:16:41,121 [INFO] 
+######################################################################
+# GRID SEARCH: FD001
+######################################################################
+2026-03-26 19:16:41,122 [INFO] 
+============================================================
+2026-03-26 19:16:41,122 [INFO] [FD001] Phase1_Structure: 40 trials  (空间=243, 覆盖率≈16.5%)
+2026-03-26 19:16:41,123 [INFO] ============================================================
+2026-03-26 19:24:09,728 [INFO] GPU: NVIDIA GeForce RTX 3080 Ti, 12.0 GB
+2026-03-26 19:24:09,729 [INFO] ======================================================================
+2026-03-26 19:24:09,729 [INFO] FreSS-Net  —  3-Phase Grid Search v4  [性能优化+显存修复版]
+2026-03-26 19:24:09,730 [INFO] DATA_DIR = ./data  |  DEVICE = cuda  |  SEED = 77
+2026-03-26 19:24:09,730 [INFO] FAST: epochs=15, T0=5, early_stop=6
+2026-03-26 19:24:09,731 [INFO] FINAL: epochs=100, T0=15, early_stop=18
+2026-03-26 19:24:09,731 [INFO] Trials: P1=40, P2=30, P3=27
+2026-03-26 19:24:09,732 [INFO] OPT-1: JIT sequential SSM (memory-safe)
+2026-03-26 19:24:09,732 [INFO] OPT-3: Consistency loss every 3 batches
+2026-03-26 19:24:09,733 [INFO] MEM-7: Gradient checkpointing enabled
+2026-03-26 19:24:09,733 [INFO] MEM-8: OOM auto-retry with batch halving
+2026-03-26 19:24:09,734 [INFO] MEM: CUDA_ALLOC_CONF=max_split_size_mb:512
+2026-03-26 19:24:09,735 [INFO] ======================================================================
+2026-03-26 19:24:09,736 [INFO]   [GPU startup] alloc=0.00GB  reserved=0.00GB
+2026-03-26 19:24:09,736 [INFO] 
+######################################################################
+# GRID SEARCH: FD001
+######################################################################
+2026-03-26 19:24:09,738 [INFO] 
+============================================================
+2026-03-26 19:24:09,739 [INFO] [FD001] Phase1_Structure: 40 trials  (空间=243, 覆盖率≈16.5%)
+2026-03-26 19:24:09,739 [INFO] ============================================================
+2026-03-26 19:26:15,687 [INFO]   [FD001] Phase1_Structure Trial 001/40 | RMSE=13.8727 | NASA=10523.4 | 126s | {'d_model': 64, 'lr': 0.0003, 'n_layers': 2, 'n_proto': 3, 'window': 40}
+2026-03-26 19:27:11,086 [INFO]   [FD001] Phase1_Structure Trial 002/40 | RMSE=84.5122 | NASA=12782791.0 | 55s | {'d_model': 96, 'lr': 0.0007, 'n_layers': 2, 'n_proto': 3, 'window': 40}
+2026-03-26 19:30:10,180 [INFO]   [FD001] Phase1_Structure Trial 003/40 | RMSE=13.2903 | NASA=10865.2 | 179s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 2, 'n_proto': 6, 'window': 40}
+2026-03-26 19:35:28,148 [INFO]   [FD001] Phase1_Structure Trial 004/40 | RMSE=12.4683 | NASA=8267.1 | 318s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 3, 'n_proto': 3, 'window': 45}
+2026-03-26 19:37:17,452 [INFO]   [FD001] Phase1_Structure Trial 005/40 | RMSE=12.8117 | NASA=8594.1 | 109s | {'d_model': 64, 'lr': 0.0007, 'n_layers': 2, 'n_proto': 4, 'window': 40}
+2026-03-26 19:55:35,886 [INFO]   [FD001] Phase1_Structure Trial 010/40 | RMSE=12.6193 | NASA=8236.6 | 254s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 3, 'n_proto': 6, 'window': 40}
+2026-03-26 19:55:36,064 [INFO]   [GPU Phase1_Structure_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-26 20:28:41,079 [INFO]   [FD001] Phase1_Structure Trial 020/40 | RMSE=11.0841 | NASA=6090.3 | 327s | {'d_model': 128, 'lr': 0.001, 'n_layers': 4, 'n_proto': 4, 'window': 40}
+2026-03-26 20:28:41,264 [INFO]   [GPU Phase1_Structure_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-26 21:08:22,635 [INFO]   [FD001] Phase1_Structure Trial 030/40 | RMSE=11.3532 | NASA=6670.5 | 175s | {'d_model': 64, 'lr': 0.001, 'n_layers': 3, 'n_proto': 6, 'window': 45}
+2026-03-26 21:08:22,808 [INFO]   [GPU Phase1_Structure_trial_30] alloc=0.02GB  reserved=0.04GB
+2026-03-26 21:43:39,546 [INFO]   [FD001] Phase1_Structure Trial 040/40 | RMSE=13.0446 | NASA=10047.0 | 224s | {'d_model': 96, 'lr': 0.0003, 'n_layers': 4, 'n_proto': 3, 'window': 35}
+2026-03-26 21:43:39,708 [INFO]   [GPU Phase1_Structure_trial_40] alloc=0.02GB  reserved=0.04GB
+2026-03-26 21:43:39,762 [INFO] [FD001] Phase1_Structure done. Best RMSE=10.9088 | NASA=5912.6 | Composite=0.0000
+2026-03-26 21:43:39,935 [INFO]   [GPU FD001_after_P1] alloc=0.02GB  reserved=0.04GB
+2026-03-26 21:43:39,936 [INFO] 
+============================================================
+2026-03-26 21:43:39,937 [INFO] [FD001] Phase2_LossWeights: 30 trials  (空间=729, 覆盖率≈4.1%)
+2026-03-26 21:43:39,937 [INFO] ============================================================
+2026-03-26 21:48:36,780 [INFO]   [FD001] Phase2_LossWeights Trial 001/30 | RMSE=10.7270 | NASA=5202.5 | 297s | {'l_cons_max': 0.03, 'l_mono': 0.12, 'l_rank': 0.05, 'l_var': 0.03, 'ref_scale': 0.18, 'w_pos': 1.0}
+2026-03-26 21:53:32,763 [INFO]   [FD001] Phase2_LossWeights Trial 002/30 | RMSE=10.8862 | NASA=5596.5 | 296s | {'l_cons_max': 0.08, 'l_mono': 0.08, 'l_rank': 0.035, 'l_var': 0.01, 'ref_scale': 0.1, 'w_pos': 1.0}
+2026-03-26 21:58:28,767 [INFO]   [FD001] Phase2_LossWeights Trial 003/30 | RMSE=11.2472 | NASA=6618.7 | 296s | {'l_cons_max': 0.03, 'l_mono': 0.12, 'l_rank': 0.035, 'l_var': 0.01, 'ref_scale': 0.18, 'w_pos': 1.15}
+2026-03-26 22:03:39,854 [INFO]   [FD001] Phase2_LossWeights Trial 004/30 | RMSE=10.6112 | NASA=5404.6 | 311s | {'l_cons_max': 0.05, 'l_mono': 0.08, 'l_rank': 0.02, 'l_var': 0.05, 'ref_scale': 0.25, 'w_pos': 1.0}
+2026-03-26 22:08:57,243 [INFO]   [FD001] Phase2_LossWeights Trial 005/30 | RMSE=10.8336 | NASA=5875.8 | 317s | {'l_cons_max': 0.03, 'l_mono': 0.04, 'l_rank': 0.035, 'l_var': 0.05, 'ref_scale': 0.1, 'w_pos': 1.0}
+2026-03-26 22:35:14,552 [INFO]   [FD001] Phase2_LossWeights Trial 010/30 | RMSE=10.8424 | NASA=5640.3 | 308s | {'l_cons_max': 0.03, 'l_mono': 0.08, 'l_rank': 0.02, 'l_var': 0.01, 'ref_scale': 0.18, 'w_pos': 1.15}
+2026-03-26 22:35:14,720 [INFO]   [GPU Phase2_LossWeights_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-26 23:25:52,513 [INFO]   [FD001] Phase2_LossWeights Trial 020/30 | RMSE=10.9134 | NASA=5846.8 | 303s | {'l_cons_max': 0.05, 'l_mono': 0.04, 'l_rank': 0.05, 'l_var': 0.05, 'ref_scale': 0.25, 'w_pos': 1.0}
+2026-03-26 23:25:52,673 [INFO]   [GPU Phase2_LossWeights_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-27 00:16:30,792 [INFO]   [FD001] Phase2_LossWeights Trial 030/30 | RMSE=10.8047 | NASA=5911.3 | 304s | {'l_cons_max': 0.05, 'l_mono': 0.12, 'l_rank': 0.05, 'l_var': 0.03, 'ref_scale': 0.25, 'w_pos': 1.3}
+2026-03-27 00:16:30,954 [INFO]   [GPU Phase2_LossWeights_trial_30] alloc=0.02GB  reserved=0.04GB
+2026-03-27 00:16:30,957 [INFO] [FD001] Phase2_LossWeights done. Best RMSE=10.5892 | NASA=5105.5 | Composite=0.0436
+2026-03-27 00:16:31,123 [INFO]   [GPU FD001_after_P2] alloc=0.02GB  reserved=0.04GB
+2026-03-27 00:16:31,124 [INFO] 
+============================================================
+2026-03-27 00:16:31,124 [INFO] [FD001] Phase3_Schedule: 27 trials  (空间=27, 覆盖率≈100.0%)
+2026-03-27 00:16:31,125 [INFO] ============================================================
+2026-03-27 00:22:47,540 [INFO]   [FD001] Phase3_Schedule Trial 001/27 | RMSE=10.9878 | NASA=5758.2 | 376s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 4}
+2026-03-27 00:26:50,088 [INFO]   [FD001] Phase3_Schedule Trial 002/27 | RMSE=10.9169 | NASA=5086.5 | 242s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 6}
+2026-03-27 00:30:36,447 [INFO]   [FD001] Phase3_Schedule Trial 003/27 | RMSE=10.9169 | NASA=5086.5 | 226s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 8}
+2026-03-27 00:36:26,958 [INFO]   [FD001] Phase3_Schedule Trial 004/27 | RMSE=10.8668 | NASA=5220.6 | 350s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 4}
+2026-03-27 00:40:11,219 [INFO]   [FD001] Phase3_Schedule Trial 005/27 | RMSE=10.9169 | NASA=5086.5 | 224s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 6}
+2026-03-27 00:59:08,558 [INFO]   [FD001] Phase3_Schedule Trial 010/27 | RMSE=10.7854 | NASA=5706.6 | 335s | {'batch_size': 256, 'cons_warm': 5, 'curriculum_epochs': 4}
+2026-03-27 00:59:08,728 [INFO]   [GPU Phase3_Schedule_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-27 01:48:29,670 [INFO]   [FD001] Phase3_Schedule Trial 020/27 | RMSE=12.0682 | NASA=7579.4 | 311s | {'batch_size': 512, 'cons_warm': 5, 'curriculum_epochs': 6}
+2026-03-27 01:48:29,834 [INFO]   [GPU Phase3_Schedule_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-27 02:21:32,563 [INFO]   [FD001] Phase3_Schedule Trial 027/27 | RMSE=12.2062 | NASA=8500.2 | 256s | {'batch_size': 512, 'cons_warm': 12, 'curriculum_epochs': 8}
+2026-03-27 02:21:32,727 [INFO] [FD001] Phase3_Schedule done. Best RMSE=10.4205 | NASA=4741.9 | Composite=0.0000
+2026-03-27 02:21:32,895 [INFO]   [GPU FD001_after_P3] alloc=0.02GB  reserved=0.04GB
+2026-03-27 02:21:32,900 [INFO] [FD001] 搜索完成，耗时 417.4 min
+2026-03-27 02:21:32,900 [INFO] [FD001] 冠军配置: {'window': 45, 'lr': 0.001, 'n_proto': 4, 'ref_scale': 0.25, 'l_mono': 0.12, 'l_cons_max': 0.08, 'l_rank': 0.035, 'l_var': 0.05, 'w_pos': 1.15, 'curriculum_epochs': 4, 'cons_warm': 12, 'batch_size': 256, 'max_rul': 125, 'wd': 0.001, 'd_model': 128, 'd_state': 32, 'n_layers': 3}
+2026-03-27 02:21:32,901 [INFO] 
+[FD001] === FINAL RETRAIN ===
+2026-03-27 02:37:15,675 [INFO] [FD001] TEST(single-best) => {'RMSE': 13.410353666075281, 'MAE': 9.185117, 'R2': 0.8880121924211641, 'NASA_Score': 334.2646179199219}
+2026-03-27 02:37:29,522 [INFO] [FD001] TEST(snapshot+TTA) => {'RMSE': 13.212366749823286, 'MAE': 9.053913, 'R2': 0.8912944943100981, 'NASA_Score': 323.49517822265625}
+2026-03-27 02:37:29,738 [INFO] [FD001] FINAL Val RMSE=10.6610 | NASA=5612.1
+2026-03-27 02:37:29,739 [INFO] [FD001] FINAL Test: {'RMSE': 13.212366749823286, 'MAE': 9.053913, 'R2': 0.8912944943100981, 'NASA_Score': 323.49517822265625}
+2026-03-27 02:37:29,910 [INFO]   [GPU after_FD001] alloc=0.02GB  reserved=0.04GB
+2026-03-27 02:37:29,911 [INFO] 
+######################################################################
+# GRID SEARCH: FD002
+######################################################################
+2026-03-27 02:37:29,913 [INFO] 
+============================================================
+2026-03-27 02:37:29,913 [INFO] [FD002] Phase1_Structure: 40 trials  (空间=243, 覆盖率≈16.5%)
+2026-03-27 02:37:29,913 [INFO] ============================================================
+2026-03-27 02:39:23,746 [INFO]   [FD002] Phase1_Structure Trial 001/40 | RMSE=87.5731 | NASA=41131056.0 | 114s | {'d_model': 64, 'lr': 0.0003, 'n_layers': 2, 'n_proto': 4, 'window': 45}
+2026-03-27 02:46:27,009 [INFO]   [FD002] Phase1_Structure Trial 002/40 | RMSE=13.0117 | NASA=26596.8 | 423s | {'d_model': 96, 'lr': 0.0007, 'n_layers': 2, 'n_proto': 4, 'window': 45}
+2026-03-27 02:55:19,723 [INFO]   [FD002] Phase1_Structure Trial 003/40 | RMSE=13.7013 | NASA=29761.7 | 533s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 2, 'n_proto': 8, 'window': 45}
+2026-03-27 03:10:03,852 [INFO]   [FD002] Phase1_Structure Trial 004/40 | RMSE=12.7777 | NASA=25082.6 | 884s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 3, 'n_proto': 4, 'window': 50}
+2026-03-27 03:15:14,633 [INFO]   [FD002] Phase1_Structure Trial 005/40 | RMSE=13.1832 | NASA=27276.5 | 311s | {'d_model': 64, 'lr': 0.0007, 'n_layers': 2, 'n_proto': 6, 'window': 45}
+2026-03-27 04:07:55,137 [INFO]   [FD002] Phase1_Structure Trial 010/40 | RMSE=13.3426 | NASA=32073.3 | 773s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 3, 'n_proto': 8, 'window': 45}
+2026-03-27 04:07:55,331 [INFO]   [GPU Phase1_Structure_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-27 05:20:12,550 [INFO]   [FD002] Phase1_Structure Trial 020/40 | RMSE=87.5731 | NASA=41131056.0 | 339s | {'d_model': 128, 'lr': 0.001, 'n_layers': 4, 'n_proto': 6, 'window': 45}
+2026-03-27 05:20:12,723 [INFO]   [GPU Phase1_Structure_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-27 07:16:24,290 [INFO]   [FD002] Phase1_Structure Trial 030/40 | RMSE=12.1859 | NASA=22860.8 | 496s | {'d_model': 64, 'lr': 0.001, 'n_layers': 3, 'n_proto': 8, 'window': 50}
+2026-03-27 07:16:24,474 [INFO]   [GPU Phase1_Structure_trial_30] alloc=0.02GB  reserved=0.04GB
+2026-03-27 08:50:52,122 [INFO]   [FD002] Phase1_Structure Trial 040/40 | RMSE=88.7881 | NASA=44526236.0 | 225s | {'d_model': 96, 'lr': 0.0003, 'n_layers': 4, 'n_proto': 4, 'window': 40}
+2026-03-27 08:50:52,293 [INFO]   [GPU Phase1_Structure_trial_40] alloc=0.02GB  reserved=0.04GB
+2026-03-27 08:50:52,296 [INFO] [FD002] Phase1_Structure done. Best RMSE=12.1859 | NASA=22860.8 | Composite=0.0000
+2026-03-27 08:50:52,487 [INFO]   [GPU FD002_after_P1] alloc=0.02GB  reserved=0.04GB
+2026-03-27 08:50:52,488 [INFO] 
+============================================================
+2026-03-27 08:50:52,488 [INFO] [FD002] Phase2_LossWeights: 30 trials  (空间=729, 覆盖率≈4.1%)
+2026-03-27 08:50:52,489 [INFO] ============================================================
+2026-03-27 08:59:07,365 [INFO]   [FD002] Phase2_LossWeights Trial 001/30 | RMSE=12.2369 | NASA=20457.0 | 495s | {'l_cons_max': 0.04, 'l_mono': 0.15, 'l_rank': 0.06, 'l_var': 0.03, 'ref_scale': 0.18, 'w_pos': 1.1}
+2026-03-27 09:07:20,415 [INFO]   [FD002] Phase2_LossWeights Trial 002/30 | RMSE=12.3605 | NASA=21975.1 | 493s | {'l_cons_max': 0.1, 'l_mono': 0.1, 'l_rank': 0.04, 'l_var': 0.02, 'ref_scale': 0.1, 'w_pos': 1.1}
+2026-03-27 09:15:33,750 [INFO]   [FD002] Phase2_LossWeights Trial 003/30 | RMSE=12.2714 | NASA=20601.1 | 493s | {'l_cons_max': 0.04, 'l_mono': 0.15, 'l_rank': 0.04, 'l_var': 0.02, 'ref_scale': 0.18, 'w_pos': 1.2}
+2026-03-27 09:23:54,976 [INFO]   [FD002] Phase2_LossWeights Trial 004/30 | RMSE=12.3355 | NASA=20362.2 | 501s | {'l_cons_max': 0.07, 'l_mono': 0.1, 'l_rank': 0.02, 'l_var': 0.05, 'ref_scale': 0.25, 'w_pos': 1.1}
+2026-03-27 09:32:13,446 [INFO]   [FD002] Phase2_LossWeights Trial 005/30 | RMSE=12.4827 | NASA=23412.8 | 498s | {'l_cons_max': 0.04, 'l_mono': 0.06, 'l_rank': 0.04, 'l_var': 0.05, 'ref_scale': 0.1, 'w_pos': 1.1}
+2026-03-27 10:13:27,268 [INFO]   [FD002] Phase2_LossWeights Trial 010/30 | RMSE=12.1307 | NASA=21238.9 | 492s | {'l_cons_max': 0.04, 'l_mono': 0.1, 'l_rank': 0.02, 'l_var': 0.02, 'ref_scale': 0.18, 'w_pos': 1.2}
+2026-03-27 10:13:27,456 [INFO]   [GPU Phase2_LossWeights_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-27 11:37:48,929 [INFO]   [FD002] Phase2_LossWeights Trial 020/30 | RMSE=12.2686 | NASA=23012.1 | 489s | {'l_cons_max': 0.07, 'l_mono': 0.06, 'l_rank': 0.06, 'l_var': 0.05, 'ref_scale': 0.25, 'w_pos': 1.1}
+2026-03-27 11:37:49,094 [INFO]   [GPU Phase2_LossWeights_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-27 12:59:35,145 [INFO]   [FD002] Phase2_LossWeights Trial 030/30 | RMSE=12.3926 | NASA=21753.4 | 493s | {'l_cons_max': 0.07, 'l_mono': 0.15, 'l_rank': 0.06, 'l_var': 0.03, 'ref_scale': 0.25, 'w_pos': 1.35}
+2026-03-27 12:59:35,316 [INFO]   [GPU Phase2_LossWeights_trial_30] alloc=0.02GB  reserved=0.04GB
+2026-03-27 12:59:35,319 [INFO] [FD002] Phase2_LossWeights done. Best RMSE=12.1786 | NASA=20487.3 | Composite=0.1076
+2026-03-27 12:59:35,493 [INFO]   [GPU FD002_after_P2] alloc=0.02GB  reserved=0.04GB
+2026-03-27 12:59:35,494 [INFO] 
+============================================================
+2026-03-27 12:59:35,494 [INFO] [FD002] Phase3_Schedule: 27 trials  (空间=27, 覆盖率≈100.0%)
+2026-03-27 12:59:35,495 [INFO] ============================================================
+2026-03-27 13:07:06,413 [INFO]   [FD002] Phase3_Schedule Trial 001/27 | RMSE=12.5280 | NASA=21581.4 | 451s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 4}
+2026-03-27 13:16:36,484 [INFO]   [FD002] Phase3_Schedule Trial 002/27 | RMSE=12.2999 | NASA=23921.5 | 570s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 6}
+2026-03-27 13:26:33,049 [INFO]   [FD002] Phase3_Schedule Trial 003/27 | RMSE=12.8207 | NASA=25453.0 | 596s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 8}
+2026-03-27 13:35:08,549 [INFO]   [FD002] Phase3_Schedule Trial 004/27 | RMSE=12.2797 | NASA=22116.2 | 515s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 4}
+2026-03-27 13:44:33,462 [INFO]   [FD002] Phase3_Schedule Trial 005/27 | RMSE=12.2040 | NASA=19465.0 | 565s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 6}
+2026-03-27 14:28:40,477 [INFO]   [FD002] Phase3_Schedule Trial 010/27 | RMSE=12.3539 | NASA=20870.8 | 561s | {'batch_size': 256, 'cons_warm': 5, 'curriculum_epochs': 4}
+2026-03-27 14:28:40,655 [INFO]   [GPU Phase3_Schedule_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-27 15:52:29,337 [INFO]   [FD002] Phase3_Schedule Trial 020/27 | RMSE=12.5944 | NASA=26859.8 | 513s | {'batch_size': 512, 'cons_warm': 5, 'curriculum_epochs': 6}
+2026-03-27 15:52:29,523 [INFO]   [GPU Phase3_Schedule_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-27 16:43:28,999 [INFO]   [FD002] Phase3_Schedule Trial 027/27 | RMSE=12.6475 | NASA=24992.7 | 395s | {'batch_size': 512, 'cons_warm': 12, 'curriculum_epochs': 8}
+2026-03-27 16:43:29,167 [INFO] [FD002] Phase3_Schedule done. Best RMSE=12.0883 | NASA=19122.7 | Composite=0.0154
+2026-03-27 16:43:29,343 [INFO]   [GPU FD002_after_P3] alloc=0.02GB  reserved=0.04GB
+2026-03-27 16:43:29,354 [INFO] [FD002] 搜索完成，耗时 846.0 min
+2026-03-27 16:43:29,355 [INFO] [FD002] 冠军配置: {'window': 50, 'lr': 0.001, 'n_proto': 8, 'ref_scale': 0.18, 'l_mono': 0.06, 'l_cons_max': 0.07, 'l_rank': 0.06, 'l_var': 0.05, 'w_pos': 1.1, 'curriculum_epochs': 8, 'cons_warm': 5, 'batch_size': 256, 'max_rul': 125, 'wd': 0.001, 'd_model': 64, 'd_state': 32, 'n_layers': 3}
+2026-03-27 16:43:29,355 [INFO] 
+[FD002] === FINAL RETRAIN ===
+2026-03-27 17:09:16,460 [INFO] [FD002] TEST(single-best) => {'RMSE': 13.0942860495881, 'MAE': 8.644464, 'R2': 0.9070061240523858, 'NASA_Score': 872.4422607421875}
+2026-03-27 17:09:49,321 [INFO] [FD002] TEST(snapshot+TTA) => {'RMSE': 12.918991043802288, 'MAE': 8.449095, 'R2': 0.9094793196858361, 'NASA_Score': 917.3333129882812}
+2026-03-27 17:09:49,542 [INFO] [FD002] FINAL Val RMSE=11.9145 | NASA=19007.0
+2026-03-27 17:09:49,542 [INFO] [FD002] FINAL Test: {'RMSE': 12.918991043802288, 'MAE': 8.449095, 'R2': 0.9094793196858361, 'NASA_Score': 917.3333129882812}
+2026-03-27 17:09:49,731 [INFO]   [GPU after_FD002] alloc=0.02GB  reserved=0.04GB
+2026-03-27 17:09:49,732 [INFO] 
+######################################################################
+# GRID SEARCH: FD003
+######################################################################
+2026-03-27 17:09:49,733 [INFO] 
+============================================================
+2026-03-27 17:09:49,733 [INFO] [FD003] Phase1_Structure: 40 trials  (空间=243, 覆盖率≈16.5%)
+2026-03-27 17:09:49,734 [INFO] ============================================================
+2026-03-27 17:12:03,228 [INFO]   [FD003] Phase1_Structure Trial 001/40 | RMSE=15.1028 | NASA=27273.5 | 133s | {'d_model': 64, 'lr': 0.0003, 'n_layers': 2, 'n_proto': 3, 'window': 40}
+2026-03-27 17:13:07,144 [INFO]   [FD003] Phase1_Structure Trial 002/40 | RMSE=21.1438 | NASA=156849.9 | 64s | {'d_model': 96, 'lr': 0.0007, 'n_layers': 2, 'n_proto': 3, 'window': 40}
+2026-03-27 17:16:46,246 [INFO]   [FD003] Phase1_Structure Trial 003/40 | RMSE=13.4499 | NASA=21919.5 | 219s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 2, 'n_proto': 6, 'window': 40}
+2026-03-27 17:23:16,625 [INFO]   [FD003] Phase1_Structure Trial 004/40 | RMSE=12.3909 | NASA=12022.6 | 390s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 3, 'n_proto': 3, 'window': 45}
+2026-03-27 17:24:02,350 [INFO]   [FD003] Phase1_Structure Trial 005/40 | RMSE=96.3291 | NASA=28174480.0 | 46s | {'d_model': 64, 'lr': 0.0007, 'n_layers': 2, 'n_proto': 4, 'window': 40}
+2026-03-27 17:41:27,076 [INFO]   [FD003] Phase1_Structure Trial 010/40 | RMSE=12.8631 | NASA=17833.4 | 298s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 3, 'n_proto': 6, 'window': 40}
+2026-03-27 17:41:27,244 [INFO]   [GPU Phase1_Structure_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-27 18:18:36,385 [INFO]   [FD003] Phase1_Structure Trial 020/40 | RMSE=11.4563 | NASA=10602.7 | 393s | {'d_model': 128, 'lr': 0.001, 'n_layers': 4, 'n_proto': 4, 'window': 40}
+2026-03-27 18:18:36,567 [INFO]   [GPU Phase1_Structure_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-27 19:06:45,296 [INFO]   [FD003] Phase1_Structure Trial 030/40 | RMSE=11.3274 | NASA=10704.9 | 213s | {'d_model': 64, 'lr': 0.001, 'n_layers': 3, 'n_proto': 6, 'window': 45}
+2026-03-27 19:06:45,465 [INFO]   [GPU Phase1_Structure_trial_30] alloc=0.02GB  reserved=0.04GB
+2026-03-27 19:42:21,535 [INFO]   [FD003] Phase1_Structure Trial 040/40 | RMSE=13.5892 | NASA=21527.5 | 277s | {'d_model': 96, 'lr': 0.0003, 'n_layers': 4, 'n_proto': 3, 'window': 35}
+2026-03-27 19:42:21,702 [INFO]   [GPU Phase1_Structure_trial_40] alloc=0.02GB  reserved=0.04GB
+2026-03-27 19:42:21,717 [INFO] [FD003] Phase1_Structure done. Best RMSE=10.2332 | NASA=6718.4 | Composite=0.0000
+2026-03-27 19:42:21,887 [INFO]   [GPU FD003_after_P1] alloc=0.02GB  reserved=0.04GB
+2026-03-27 19:42:21,888 [INFO] 
+============================================================
+2026-03-27 19:42:21,888 [INFO] [FD003] Phase2_LossWeights: 30 trials  (空间=729, 覆盖率≈4.1%)
+2026-03-27 19:42:21,889 [INFO] ============================================================
+2026-03-27 19:50:29,523 [INFO]   [FD003] Phase2_LossWeights Trial 001/30 | RMSE=10.2997 | NASA=7642.8 | 488s | {'l_cons_max': 0.04, 'l_mono': 0.12, 'l_rank': 0.05, 'l_var': 0.03, 'ref_scale': 0.18, 'w_pos': 1.0}
+2026-03-27 19:58:41,699 [INFO]   [FD003] Phase2_LossWeights Trial 002/30 | RMSE=11.2610 | NASA=10051.2 | 492s | {'l_cons_max': 0.1, 'l_mono': 0.08, 'l_rank': 0.035, 'l_var': 0.01, 'ref_scale': 0.1, 'w_pos': 1.0}
+2026-03-27 20:06:46,135 [INFO]   [FD003] Phase2_LossWeights Trial 003/30 | RMSE=10.5091 | NASA=9018.1 | 484s | {'l_cons_max': 0.04, 'l_mono': 0.12, 'l_rank': 0.035, 'l_var': 0.01, 'ref_scale': 0.18, 'w_pos': 1.15}
+2026-03-27 20:14:49,710 [INFO]   [FD003] Phase2_LossWeights Trial 004/30 | RMSE=10.3577 | NASA=6664.4 | 483s | {'l_cons_max': 0.07, 'l_mono': 0.08, 'l_rank': 0.02, 'l_var': 0.05, 'ref_scale': 0.25, 'w_pos': 1.0}
+2026-03-27 20:22:53,216 [INFO]   [FD003] Phase2_LossWeights Trial 005/30 | RMSE=11.1721 | NASA=8689.2 | 483s | {'l_cons_max': 0.04, 'l_mono': 0.04, 'l_rank': 0.035, 'l_var': 0.05, 'ref_scale': 0.1, 'w_pos': 1.0}
+2026-03-27 21:02:39,734 [INFO]   [FD003] Phase2_LossWeights Trial 010/30 | RMSE=10.5908 | NASA=7225.2 | 476s | {'l_cons_max': 0.04, 'l_mono': 0.08, 'l_rank': 0.02, 'l_var': 0.01, 'ref_scale': 0.18, 'w_pos': 1.15}
+2026-03-27 21:02:39,907 [INFO]   [GPU Phase2_LossWeights_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-27 22:22:31,811 [INFO]   [FD003] Phase2_LossWeights Trial 020/30 | RMSE=10.5064 | NASA=7053.5 | 476s | {'l_cons_max': 0.07, 'l_mono': 0.04, 'l_rank': 0.05, 'l_var': 0.05, 'ref_scale': 0.25, 'w_pos': 1.0}
+2026-03-27 22:22:31,982 [INFO]   [GPU Phase2_LossWeights_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-27 23:41:52,849 [INFO]   [FD003] Phase2_LossWeights Trial 030/30 | RMSE=10.4928 | NASA=7103.6 | 476s | {'l_cons_max': 0.07, 'l_mono': 0.12, 'l_rank': 0.05, 'l_var': 0.03, 'ref_scale': 0.25, 'w_pos': 1.3}
+2026-03-27 23:41:53,008 [INFO]   [GPU Phase2_LossWeights_trial_30] alloc=0.02GB  reserved=0.04GB
+2026-03-27 23:41:53,011 [INFO] [FD003] Phase2_LossWeights done. Best RMSE=10.3255 | NASA=6451.1 | Composite=0.0753
+2026-03-27 23:41:53,169 [INFO]   [GPU FD003_after_P2] alloc=0.02GB  reserved=0.04GB
+2026-03-27 23:41:53,170 [INFO] 
+============================================================
+2026-03-27 23:41:53,171 [INFO] [FD003] Phase3_Schedule: 27 trials  (空间=27, 覆盖率≈100.0%)
+2026-03-27 23:41:53,171 [INFO] ============================================================
+2026-03-27 23:50:04,412 [INFO]   [FD003] Phase3_Schedule Trial 001/27 | RMSE=11.0306 | NASA=8151.5 | 491s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 4}
+2026-03-27 23:59:19,572 [INFO]   [FD003] Phase3_Schedule Trial 002/27 | RMSE=10.8506 | NASA=7400.5 | 555s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 6}
+2026-03-28 00:03:38,768 [INFO]   [FD003] Phase3_Schedule Trial 003/27 | RMSE=11.8903 | NASA=8584.6 | 259s | {'batch_size': 128, 'cons_warm': 5, 'curriculum_epochs': 8}
+2026-03-28 00:12:45,016 [INFO]   [FD003] Phase3_Schedule Trial 004/27 | RMSE=10.7202 | NASA=8012.4 | 546s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 4}
+2026-03-28 00:21:31,319 [INFO]   [FD003] Phase3_Schedule Trial 005/27 | RMSE=10.6350 | NASA=7840.1 | 526s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 6}
+2026-03-28 00:50:31,025 [INFO]   [FD003] Phase3_Schedule Trial 010/27 | RMSE=10.4649 | NASA=7148.8 | 526s | {'batch_size': 256, 'cons_warm': 5, 'curriculum_epochs': 4}
+2026-03-28 00:50:31,198 [INFO]   [GPU Phase3_Schedule_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-28 02:09:09,856 [INFO]   [FD003] Phase3_Schedule Trial 020/27 | RMSE=11.9179 | NASA=11335.7 | 489s | {'batch_size': 512, 'cons_warm': 5, 'curriculum_epochs': 6}
+2026-03-28 02:09:10,016 [INFO]   [GPU Phase3_Schedule_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-28 03:01:03,213 [INFO]   [FD003] Phase3_Schedule Trial 027/27 | RMSE=11.3421 | NASA=9954.3 | 402s | {'batch_size': 512, 'cons_warm': 12, 'curriculum_epochs': 8}
+2026-03-28 03:01:03,390 [INFO] [FD003] Phase3_Schedule done. Best RMSE=10.3255 | NASA=6451.1 | Composite=0.0115
+2026-03-28 03:01:03,554 [INFO]   [GPU FD003_after_P3] alloc=0.02GB  reserved=0.04GB
+2026-03-28 03:01:03,568 [INFO] [FD003] 搜索完成，耗时 591.2 min
+2026-03-28 03:01:03,569 [INFO] [FD003] 冠军配置: {'window': 45, 'lr': 0.001, 'n_proto': 6, 'ref_scale': 0.25, 'l_mono': 0.12, 'l_cons_max': 0.1, 'l_rank': 0.035, 'l_var': 0.05, 'w_pos': 1.3, 'curriculum_epochs': 6, 'cons_warm': 8, 'batch_size': 256, 'max_rul': 125, 'wd': 0.001, 'd_model': 128, 'd_state': 32, 'n_layers': 4}
+2026-03-28 03:01:03,570 [INFO] 
+[FD003] === FINAL RETRAIN ===
+2026-03-28 03:26:30,739 [INFO] [FD003] TEST(single-best) => {'RMSE': 12.288556514734362, 'MAE': 8.517422, 'R2': 0.9015577883334426, 'NASA_Score': 284.56854248046875}
+2026-03-28 03:26:47,445 [INFO] [FD003] TEST(snapshot+TTA) => {'RMSE': 12.785482661774301, 'MAE': 8.750846, 'R2': 0.8934351767928773, 'NASA_Score': 327.3738098144531}
+2026-03-28 03:26:47,653 [INFO] [FD003] FINAL Val RMSE=10.4823 | NASA=8074.4
+2026-03-28 03:26:47,654 [INFO] [FD003] FINAL Test: {'RMSE': 12.785482661774301, 'MAE': 8.750846, 'R2': 0.8934351767928773, 'NASA_Score': 327.3738098144531}
+2026-03-28 03:26:47,816 [INFO]   [GPU after_FD003] alloc=0.02GB  reserved=0.04GB
+2026-03-28 03:26:47,817 [INFO] 
+######################################################################
+# GRID SEARCH: FD004
+######################################################################
+2026-03-28 03:26:47,819 [INFO] 
+============================================================
+2026-03-28 03:26:47,819 [INFO] [FD004] Phase1_Structure: 40 trials  (空间=162, 覆盖率≈24.7%)
+2026-03-28 03:26:47,819 [INFO] ============================================================
+2026-03-28 03:40:42,783 [INFO]   [FD004] Phase1_Structure Trial 001/40 | RMSE=16.6047 | NASA=250972.7 | 835s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 3, 'n_proto': 6, 'window': 45}
+2026-03-28 03:51:38,418 [INFO]   [FD004] Phase1_Structure Trial 002/40 | RMSE=16.1389 | NASA=256031.7 | 655s | {'d_model': 96, 'lr': 0.0007, 'n_layers': 3, 'n_proto': 6, 'window': 45}
+2026-03-28 04:02:31,181 [INFO]   [FD004] Phase1_Structure Trial 003/40 | RMSE=16.9352 | NASA=263183.5 | 653s | {'d_model': 96, 'lr': 0.0003, 'n_layers': 3, 'n_proto': 10, 'window': 45}
+2026-03-28 04:23:28,983 [INFO]   [FD004] Phase1_Structure Trial 004/40 | RMSE=16.3738 | NASA=238128.8 | 1258s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 4, 'n_proto': 6, 'window': 50}
+2026-03-28 04:34:22,375 [INFO]   [FD004] Phase1_Structure Trial 005/40 | RMSE=16.1292 | NASA=263918.3 | 653s | {'d_model': 96, 'lr': 0.0007, 'n_layers': 3, 'n_proto': 8, 'window': 45}
+2026-03-28 05:31:13,780 [INFO]   [FD004] Phase1_Structure Trial 010/40 | RMSE=16.2550 | NASA=241637.1 | 1090s | {'d_model': 128, 'lr': 0.0003, 'n_layers': 4, 'n_proto': 10, 'window': 45}
+2026-03-28 05:31:13,951 [INFO]   [GPU Phase1_Structure_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-28 07:35:05,907 [INFO]   [FD004] Phase1_Structure Trial 020/40 | RMSE=94.8705 | NASA=62674636.0 | 248s | {'d_model': 96, 'lr': 0.0003, 'n_layers': 4, 'n_proto': 6, 'window': 40}
+2026-03-28 07:35:06,077 [INFO]   [GPU Phase1_Structure_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-28 10:11:17,482 [INFO]   [FD004] Phase1_Structure Trial 030/40 | RMSE=17.6643 | NASA=170054.5 | 810s | {'d_model': 96, 'lr': 0.001, 'n_layers': 4, 'n_proto': 10, 'window': 50}
+2026-03-28 10:11:17,664 [INFO]   [GPU Phase1_Structure_trial_30] alloc=0.02GB  reserved=0.04GB
+2026-03-28 12:24:08,368 [INFO]   [FD004] Phase1_Structure Trial 040/40 | RMSE=15.9737 | NASA=260218.9 | 952s | {'d_model': 128, 'lr': 0.0007, 'n_layers': 3, 'n_proto': 8, 'window': 50}
+2026-03-28 12:24:08,553 [INFO]   [GPU Phase1_Structure_trial_40] alloc=0.02GB  reserved=0.04GB
+2026-03-28 12:24:08,556 [INFO] [FD004] Phase1_Structure done. Best RMSE=15.9620 | NASA=243724.6 | Composite=0.0007
+2026-03-28 12:24:08,735 [INFO]   [GPU FD004_after_P1] alloc=0.02GB  reserved=0.04GB
+2026-03-28 12:24:08,736 [INFO] 
+============================================================
+2026-03-28 12:24:08,736 [INFO] [FD004] Phase2_LossWeights: 30 trials  (空间=729, 覆盖率≈4.1%)
+2026-03-28 12:24:08,737 [INFO] ============================================================
+2026-03-28 12:46:45,366 [INFO]   [FD004] Phase2_LossWeights Trial 001/30 | RMSE=16.1077 | NASA=243254.5 | 1357s | {'l_cons_max': 0.04, 'l_mono': 0.15, 'l_rank': 0.06, 'l_var': 0.03, 'ref_scale': 0.18, 'w_pos': 1.05}
+2026-03-28 13:09:22,768 [INFO]   [FD004] Phase2_LossWeights Trial 002/30 | RMSE=15.8010 | NASA=223533.0 | 1357s | {'l_cons_max': 0.1, 'l_mono': 0.1, 'l_rank': 0.04, 'l_var': 0.02, 'ref_scale': 0.1, 'w_pos': 1.05}
+2026-03-28 13:31:59,881 [INFO]   [FD004] Phase2_LossWeights Trial 003/30 | RMSE=15.6402 | NASA=251103.5 | 1357s | {'l_cons_max': 0.04, 'l_mono': 0.15, 'l_rank': 0.04, 'l_var': 0.02, 'ref_scale': 0.18, 'w_pos': 1.15}
+2026-03-28 13:55:12,771 [INFO]   [FD004] Phase2_LossWeights Trial 004/30 | RMSE=16.4096 | NASA=233736.1 | 1393s | {'l_cons_max': 0.07, 'l_mono': 0.1, 'l_rank': 0.02, 'l_var': 0.05, 'ref_scale': 0.25, 'w_pos': 1.05}
+2026-03-28 14:18:34,086 [INFO]   [FD004] Phase2_LossWeights Trial 005/30 | RMSE=16.3598 | NASA=244889.2 | 1401s | {'l_cons_max': 0.04, 'l_mono': 0.06, 'l_rank': 0.04, 'l_var': 0.05, 'ref_scale': 0.1, 'w_pos': 1.05}
+2026-03-28 15:58:16,855 [INFO]   [FD004] Phase2_LossWeights Trial 010/30 | RMSE=16.0477 | NASA=256723.6 | 1392s | {'l_cons_max': 0.04, 'l_mono': 0.1, 'l_rank': 0.02, 'l_var': 0.02, 'ref_scale': 0.18, 'w_pos': 1.15}
+2026-03-28 15:58:17,040 [INFO]   [GPU Phase2_LossWeights_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-28 19:33:09,658 [INFO]   [FD004] Phase2_LossWeights Trial 020/30 | RMSE=16.1867 | NASA=255023.7 | 1370s | {'l_cons_max': 0.07, 'l_mono': 0.06, 'l_rank': 0.06, 'l_var': 0.05, 'ref_scale': 0.25, 'w_pos': 1.05}
+2026-03-28 19:33:09,831 [INFO]   [GPU Phase2_LossWeights_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-28 23:04:10,145 [INFO]   [FD004] Phase2_LossWeights Trial 030/30 | RMSE=16.1995 | NASA=237043.4 | 1373s | {'l_cons_max': 0.07, 'l_mono': 0.15, 'l_rank': 0.06, 'l_var': 0.03, 'ref_scale': 0.25, 'w_pos': 1.3}
+2026-03-28 23:04:10,332 [INFO]   [GPU Phase2_LossWeights_trial_30] alloc=0.02GB  reserved=0.04GB
+2026-03-28 23:04:10,335 [INFO] [FD004] Phase2_LossWeights done. Best RMSE=16.3756 | NASA=202175.5 | Composite=0.1482
+2026-03-28 23:04:10,512 [INFO]   [GPU FD004_after_P2] alloc=0.02GB  reserved=0.04GB
+2026-03-28 23:04:10,513 [INFO] 
+============================================================
+2026-03-28 23:04:10,513 [INFO] [FD004] Phase3_Schedule: 27 trials  (空间=27, 覆盖率≈100.0%)
+2026-03-28 23:04:10,514 [INFO] ============================================================
+2026-03-28 23:31:42,752 [INFO]   [FD004] Phase3_Schedule Trial 001/27 | RMSE=16.7866 | NASA=190114.8 | 1652s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 6}
+2026-03-28 23:43:51,580 [INFO]   [FD004] Phase3_Schedule Trial 002/27 | RMSE=17.3646 | NASA=230681.7 | 729s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 8}
+2026-03-28 23:55:18,149 [INFO]   [FD004] Phase3_Schedule Trial 003/27 | RMSE=17.3646 | NASA=230681.7 | 686s | {'batch_size': 128, 'cons_warm': 8, 'curriculum_epochs': 10}
+2026-03-29 00:21:17,995 [INFO]   [FD004] Phase3_Schedule Trial 004/27 | RMSE=16.0749 | NASA=227234.7 | 1560s | {'batch_size': 128, 'cons_warm': 10, 'curriculum_epochs': 6}
+2026-03-29 00:32:53,532 [INFO]   [FD004] Phase3_Schedule Trial 005/27 | RMSE=17.3646 | NASA=230681.7 | 695s | {'batch_size': 128, 'cons_warm': 10, 'curriculum_epochs': 8}
+2026-03-29 01:55:00,868 [INFO]   [FD004] Phase3_Schedule Trial 010/27 | RMSE=16.5025 | NASA=233627.5 | 1479s | {'batch_size': 256, 'cons_warm': 8, 'curriculum_epochs': 6}
+2026-03-29 01:55:01,037 [INFO]   [GPU Phase3_Schedule_trial_10] alloc=0.02GB  reserved=0.04GB
+2026-03-29 05:36:49,243 [INFO]   [FD004] Phase3_Schedule Trial 020/27 | RMSE=16.1625 | NASA=255846.3 | 1373s | {'batch_size': 512, 'cons_warm': 8, 'curriculum_epochs': 8}
+2026-03-29 05:36:49,414 [INFO]   [GPU Phase3_Schedule_trial_20] alloc=0.02GB  reserved=0.04GB
+2026-03-29 08:03:13,524 [INFO]   [FD004] Phase3_Schedule Trial 027/27 | RMSE=16.2048 | NASA=267393.3 | 1125s | {'batch_size': 512, 'cons_warm': 14, 'curriculum_epochs': 10}
+2026-03-29 08:03:13,693 [INFO] [FD004] Phase3_Schedule done. Best RMSE=16.0932 | NASA=196241.7 | Composite=0.1666
+2026-03-29 08:03:13,876 [INFO]   [GPU FD004_after_P3] alloc=0.02GB  reserved=0.04GB
+2026-03-29 08:03:13,910 [INFO] [FD004] 搜索完成，耗时 1716.4 min
+2026-03-29 08:03:13,911 [INFO] [FD004] 冠军配置: {'window': 45, 'lr': 0.001, 'n_proto': 6, 'ref_scale': 0.1, 'l_mono': 0.06, 'l_cons_max': 0.04, 'l_rank': 0.04, 'l_var': 0.03, 'w_pos': 1.15, 'curriculum_epochs': 8, 'cons_warm': 8, 'batch_size': 256, 'max_rul': 125, 'wd': 0.001, 'd_model': 128, 'd_state': 32, 'n_layers': 5}
+2026-03-29 08:03:13,911 [INFO] 
+[FD004] === FINAL RETRAIN ===
+2026-03-29 10:05:43,934 [INFO] [FD004] TEST(single-best) => {'RMSE': 14.461187046232851, 'MAE': 9.673292, 'R2': 0.8867985907008462, 'NASA_Score': 1071.8880615234375}
+2026-03-29 10:06:32,979 [INFO] [FD004] TEST(snapshot+TTA) => {'RMSE': 13.674955568119374, 'MAE': 8.963119, 'R2': 0.8987731356190178, 'NASA_Score': 988.9761352539062}
+2026-03-29 10:06:33,208 [INFO] [FD004] FINAL Val RMSE=16.0609 | NASA=184712.3
+2026-03-29 10:06:33,208 [INFO] [FD004] FINAL Test: {'RMSE': 13.674955568119374, 'MAE': 8.963119, 'R2': 0.8987731356190178, 'NASA_Score': 988.9761352539062}
+2026-03-29 10:06:33,384 [INFO]   [GPU after_FD004] alloc=0.02GB  reserved=0.04GB
+2026-03-29 10:06:33,387 [INFO] 
+============================================================
+2026-03-29 10:06:33,387 [INFO]        FINAL RESULTS  (snapshot + TTA)
+2026-03-29 10:06:33,388 [INFO] ============================================================
+2026-03-29 10:06:33,420 [INFO] 
+     FD      RMSE      MAE       R2  NASA_Score
+  FD001 13.212367 9.053913 0.891294  323.495178
+  FD002 12.918991 8.449095 0.909479  917.333313
+  FD003 12.785483 8.750846 0.893435  327.373810
+  FD004 13.674956 8.963119 0.898773  988.976135
+Average 13.147949 8.804243 0.898246  639.294609
+2026-03-29 10:06:33,420 [INFO] 
+Total time: 3762.4 min
+2026-03-29 10:06:33,421 [INFO] Peak GPU memory: 3.59 GB
+2026-03-29 10:06:33,432 [INFO] 
+# ===== Copy-paste BEST_CFG =====
+2026-03-29 10:06:33,433 [INFO] BEST_CFG = {
+2026-03-29 10:06:33,433 [INFO]     "FD001": dict(batch_size=256, cons_warm=12, curriculum_epochs=4, d_model=128, d_state=32, l_cons_max=0.08, l_mono=0.12, l_rank=0.035, l_var=0.05, lr=0.001, max_rul=125, n_layers=3, n_proto=4, ref_scale=0.25, w_pos=1.15, wd=0.001, window=45),
+2026-03-29 10:06:33,434 [INFO]     "FD002": dict(batch_size=256, cons_warm=5, curriculum_epochs=8, d_model=64, d_state=32, l_cons_max=0.07, l_mono=0.06, l_rank=0.06, l_var=0.05, lr=0.001, max_rul=125, n_layers=3, n_proto=8, ref_scale=0.18, w_pos=1.1, wd=0.001, window=50),
+2026-03-29 10:06:33,434 [INFO]     "FD003": dict(batch_size=256, cons_warm=8, curriculum_epochs=6, d_model=128, d_state=32, l_cons_max=0.1, l_mono=0.12, l_rank=0.035, l_var=0.05, lr=0.001, max_rul=125, n_layers=4, n_proto=6, ref_scale=0.25, w_pos=1.3, wd=0.001, window=45),
+2026-03-29 10:06:33,435 [INFO]     "FD004": dict(batch_size=256, cons_warm=8, curriculum_epochs=8, d_model=128, d_state=32, l_cons_max=0.04, l_mono=0.06, l_rank=0.04, l_var=0.03, lr=0.001, max_rul=125, n_layers=5, n_proto=6, ref_scale=0.1, w_pos=1.15, wd=0.001, window=45),
+2026-03-29 10:06:33,435 [INFO] }
